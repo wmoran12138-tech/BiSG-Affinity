@@ -1,0 +1,5 @@
+# Install PyTorch for the target device before installing these dependencies.
+numpy==1.26.4
+scipy==1.15.2
+biopython==1.85
+fair-esm==2.0.0
